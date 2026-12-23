@@ -25,7 +25,12 @@ classifiers = [
     "Topic :: Software Development :: Libraries",
     "Topic :: Software Development :: Libraries :: Python Modules",
 ]
-dependencies = ["reaf-sim>=1.1.0", "torch==2.15.0", "torchvision==0.29.2"]
+dependencies = [
+    "mujoco-studio>=4.2.0",
+    "mujoco-warp>=4.2.0",
+    "torch==2.16.0",
+    "torchvision==0.29.2",
+]
 
 [project.urls]
 repository = "https://github.com/Achronus/velora"
@@ -33,8 +38,10 @@ documentation = "https://velora.achronus.dev"
 issues = "https://github.com/Achronus/velora/issues"
 
 [dependency-groups]
-dev = ["pytest>=8.3.0"]
-docs = ["mkdocstrings-python==2.0.11", "zensical>=0.1.2"]
+dev = [
+    "pybind11-stubgen>=3.0.0",
+]
+docs = ["mkdocstrings-python==2.0.11", "zensical>=0.1.7"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
@@ -47,7 +54,7 @@ include = ["velora*"]
 
 [[tool.uv.index]]
 name = "pytorch-cuda"
-url = "https://download.pytorch.org/whl/cu132"
+url = "https://download.pytorch.org/whl/cu134"
 explicit = true
 
 [tool.uv.sources]
