@@ -1,4 +1,3 @@
-from __future__ import annotations
-from mujoco import FatalError
-from mujoco import UnexpectedError
-__all__: list[str] = ['FatalError', 'UnexpectedError']
+from mujoco import FatalError, UnexpectedError
+
+__all__: list[str] = ["FatalError", "UnexpectedError"]
